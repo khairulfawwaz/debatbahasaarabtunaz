@@ -1,0 +1,1302 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المناظرات باللغة العربية</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts for High-Quality Arabic Naskh Calligraphy -->
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400;1,700&family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome Premium Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        body {
+            font-family: 'Noto Naskh Arabic', 'Amiri', serif;
+            background-color: #fbf9f9;
+        }
+        /* Custom Premium Burgundy & Soft Pink matching image_6026dc.png */
+        .bg-burgundy {
+            background-color: #800020;
+        }
+        .text-burgundy {
+            color: #800020;
+        }
+        .border-burgundy {
+            border-color: #800020;
+        }
+        .bg-pink-light {
+            background-color: #ffd1d1;
+        }
+        
+        /* Premium ribbon styling matching image_6026dc.png banner curvature */
+        .ribbon-header {
+            background: linear-gradient(135deg, #800020 0%, #a01030 100%);
+            position: relative;
+            box-shadow: 0 6px 20px rgba(128, 0, 32, 0.15);
+        }
+        .ribbon-header::before, .ribbon-header::after {
+            content: '';
+            position: absolute;
+            bottom: -8px;
+            border-top: 8px solid #4a0010;
+            z-index: -1;
+        }
+        .ribbon-header::before {
+            left: 12px;
+            border-left: 8px solid transparent;
+        }
+        .ribbon-header::after {
+            right: 12px;
+            border-right: 8px solid transparent;
+        }
+        .naskh-bold {
+            font-weight: 700;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col text-slate-800">
+
+    <!-- ================= TOP HEADER (No Microphone Icon Box & No Version Number) ================= -->
+    <header class="bg-gradient-to-r from-red-950 via-burgundy to-red-900 text-white shadow-xl border-b-4 border-amber-500">
+        <div class="container mx-auto px-4 py-4 flex flex-col md:flex-row justify-between items-center gap-4">
+            <!-- App Branding -->
+            <div class="flex items-center space-x-3 space-x-reverse">
+                <div>
+                    <h1 class="text-xl md:text-2xl font-extrabold tracking-wide">المناظرات باللغة العربية</h1>
+                    <p class="text-xs text-red-200 tracking-widest font-light">المدرسة الثانوية الوطنية الدينية تون أحمد زيدي</p>
+                </div>
+            </div>
+
+            <!-- Navigation Tabs -->
+            <nav class="flex items-center gap-2 overflow-x-auto w-full md:w-auto py-1 justify-center md:justify-end">
+                <button onclick="switchTab('utama')" id="btn-utama" class="tab-btn px-4 py-2.5 rounded-xl text-sm font-bold transition duration-300 bg-white/20 text-white flex items-center gap-2 shadow-inner">
+                    <i class="fa-solid fa-house"></i> الرئيسية
+                </button>
+                <button onclick="switchTab('juri')" id="btn-juri" class="tab-btn px-4 py-2.5 rounded-xl text-sm font-bold transition duration-300 hover:bg-white/10 text-red-100 flex items-center gap-2">
+                    <i class="fa-solid fa-gavel"></i> بوابة التحكيم والإدارة
+                </button>
+                <button onclick="switchTab('keputusan')" id="btn-keputusan" class="tab-btn px-4 py-2.5 rounded-xl text-sm font-bold transition duration-300 hover:bg-white/10 text-red-100 flex items-center gap-2">
+                    <i class="fa-solid fa-trophy text-amber-400"></i> نتائج المباريات
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="flex-grow container mx-auto px-4 py-8 max-w-7xl">
+
+        <!-- ================= 1. HOMEPAGE (INFO ONLY - Minimum text as requested) ================= -->
+        <section id="tab-utama" class="tab-content space-y-8">
+            <div class="max-w-4xl mx-auto bg-white rounded-3xl shadow-xl overflow-hidden border border-slate-100 relative">
+                <!-- Golden Islamic Geometric Header Trim -->
+                <div class="h-3 bg-gradient-to-r from-amber-500 via-amber-300 to-amber-600"></div>
+                
+                <div class="p-8 md:p-12 text-center space-y-8 relative z-10">
+                    <div class="space-y-4">
+                        <h2 class="text-3xl md:text-5xl font-extrabold text-red-950 leading-tight">
+                            البطولة للمناظرات <span class="whitespace-nowrap">باللغة العربية</span>
+                        </h2>
+                        <p class="text-amber-600 text-lg md:text-xl font-bold tracking-wide italic">
+                            بِالْعَرَبِيَّةِ نَرْتَقِي وَنَبْنِي الْعُقُول
+                        </p>
+                    </div>
+
+                    <!-- Exact Announcement Info Grid required by user -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 pt-4">
+                        <!-- Date Card -->
+                        <div class="bg-gradient-to-br from-red-50 to-white p-6 rounded-2xl border border-red-100 flex flex-col items-center justify-center space-y-2 shadow-sm">
+                            <div class="p-3 bg-burgundy text-white rounded-xl text-lg">
+                                <i class="fa-solid fa-calendar-day"></i>
+                            </div>
+                            <span class="text-xs text-slate-400 font-bold">التاريخ</span>
+                            <span class="text-base font-extrabold text-slate-800">15 يوليو 2026</span>
+                        </div>
+
+                        <!-- Day Card -->
+                        <div class="bg-gradient-to-br from-red-50 to-white p-6 rounded-2xl border border-red-100 flex flex-col items-center justify-center space-y-2 shadow-sm">
+                            <div class="p-3 bg-burgundy text-white rounded-xl text-lg">
+                                <i class="fa-solid fa-clock-rotate-left"></i>
+                            </div>
+                            <span class="text-xs text-slate-400 font-bold">اليوم</span>
+                            <span class="text-base font-extrabold text-slate-800">الأربعاء</span>
+                        </div>
+
+                        <!-- Venue Card -->
+                        <div class="bg-gradient-to-br from-red-50 to-white p-6 rounded-2xl border border-red-100 flex flex-col items-center justify-center space-y-2 shadow-sm">
+                            <div class="p-3 bg-burgundy text-white rounded-xl text-lg">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <span class="text-xs text-slate-400 font-bold">المكان</span>
+                            <span class="text-base font-extrabold text-slate-800">سكن الطلاب</span>
+                        </div>
+
+                        <!-- Time Card -->
+                        <div class="bg-gradient-to-br from-red-50 to-white p-6 rounded-2xl border border-red-100 flex flex-col items-center justify-center space-y-2 shadow-sm">
+                            <div class="p-3 bg-burgundy text-white rounded-xl text-lg">
+                                <i class="fa-solid fa-hourglass-start"></i>
+                            </div>
+                            <span class="text-xs text-slate-400 font-bold">الوقت</span>
+                            <span class="text-base font-extrabold text-slate-800" dir="ltr">2.00 - 5.00 p.m.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ================= 2. JURY/ADMIN PORTAL (Removing الآمن\الآمنة) ================= -->
+        <section id="tab-juri" class="tab-content hidden space-y-8">
+            <!-- Locked State -->
+            <div id="juri-lock-screen" class="max-w-md mx-auto bg-white p-8 rounded-3xl shadow-xl border border-slate-100 space-y-6">
+                <div class="text-center space-y-2">
+                    <div class="inline-flex p-4 bg-red-50 rounded-full text-burgundy mb-2">
+                        <i class="fa-solid fa-lock text-3xl"></i>
+                    </div>
+                    <h2 class="text-2xl font-bold text-red-950">بوابة التحكيم والإدارة</h2>
+                    <p class="text-slate-500 text-xs">يرجى إدخال كلمة المرور لمتابعة تعديل متحدثي الفرق ورصد الجولات.</p>
+                </div>
+
+                <div class="space-y-4">
+                    <div>
+                        <label class="block text-xs font-bold text-slate-600 mb-2">كلمة المرور الخاصة بالمنظومة</label>
+                        <input type="password" id="juri-pass-input" placeholder="••••••••" class="w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-burgundy text-center text-sm font-semibold tracking-widest">
+                    </div>
+
+                    <button onclick="unlockJury()" class="w-full py-3 bg-burgundy hover:bg-red-800 text-white rounded-xl font-bold transition text-sm shadow-md flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-arrow-right-to-bracket"></i> دخول إلى لوحة التحكم
+                    </button>
+                </div>
+            </div>
+
+            <!-- Unlocked Dashboard State -->
+            <div id="juri-dashboard" class="hidden space-y-8">
+                <!-- Welcome Banner -->
+                <div class="bg-white p-6 rounded-3xl shadow-md border border-slate-100 flex flex-wrap justify-between items-center gap-4">
+                    <div class="space-y-1">
+                        <span class="text-xs font-bold text-burgundy uppercase tracking-widest">مرحبًا بعضو هيئة التحكيم والإدارة</span>
+                        <h2 class="text-2xl font-bold text-red-950">لوحة التحكم التفاعلية لبطولة المناظرات</h2>
+                        <p class="text-slate-500 text-xs">يمكنك الآن تعديل أسماء المتحدثين لكل فريق، وإدخال درجات الجولات وتحديث النتائج فوراً للجمهور.</p>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <!-- Reset System Data Button -->
+                        <button onclick="triggerResetModal()" class="px-4 py-2 bg-red-100 hover:bg-red-200 text-red-700 rounded-xl text-xs font-bold transition border border-red-200">
+                            <i class="fa-solid fa-rotate-left ml-1"></i> إعادة تعيين النظام بالكامل
+                        </button>
+                        <button onclick="lockJury()" class="px-4 py-2 bg-slate-100 hover:bg-red-50 text-red-700 rounded-xl text-xs font-bold transition border border-red-100">
+                            <i class="fa-solid fa-sign-out-alt ml-1"></i> تسجيل الخروج
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 4 Teams (5 Debaters each) Editor Section (Using المتناظرين / متحدث) -->
+                <div class="bg-white p-6 rounded-3xl shadow-md border border-slate-100 space-y-6">
+                    <h3 class="text-lg font-bold text-red-950 flex items-center gap-2 border-b pb-4">
+                        <i class="fa-solid fa-user-gear text-amber-500"></i> إدارة وتعديل أسماء الفرق والمتناظرين (5 لكل فريق)
+                    </h3>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                        <!-- Dynamic team cards will render here with inputs -->
+                        <div id="team-editors-container" class="contents"></div>
+                    </div>
+                    
+                    <div class="flex justify-end">
+                        <button onclick="saveTeams()" class="px-6 py-2.5 bg-amber-500 hover:bg-amber-600 text-red-950 font-bold rounded-xl text-xs shadow transition">
+                            <i class="fa-solid fa-floppy-disk ml-1"></i> حفظ تعديلات الفرق والمتناظرين
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Scoring Interface -->
+                <div class="bg-white p-6 rounded-3xl shadow-md border border-slate-100 space-y-6">
+                    <h3 class="text-lg font-bold text-red-950 flex items-center gap-2 border-b pb-4">
+                        <i class="fa-solid fa-square-poll-horizontal text-amber-500"></i> إدارة ورصد درجات الجولات الأربع
+                    </h3>
+
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+                        <!-- Left Side: Match Selector -->
+                        <div class="lg:col-span-4 space-y-4">
+                            <label class="block text-xs font-bold text-slate-600 mb-1">اختر الجولة المراد رصدها أو تحديثها:</label>
+                            <div class="space-y-3" id="match-selector-list">
+                                <!-- Dynamic matches list with status buttons -->
+                            </div>
+                        </div>
+
+                        <!-- Right Side: Detailed Scoring form -->
+                        <div class="lg:col-span-8 bg-slate-50 p-6 rounded-2xl border border-slate-200 hidden" id="scoring-form-panel">
+                            <h4 class="text-md font-bold text-red-950 mb-4 pb-2 border-b" id="scoring-panel-title">تحديث نتيجة جولة</h4>
+                            
+                            <form id="scoring-form" onsubmit="submitScores(event)" class="space-y-6">
+                                <input type="hidden" id="current-form-match-id">
+
+                                <!-- تحديد دور الفرق (حكومة / معارضة) -->
+                                <div class="bg-white p-4 rounded-xl border border-slate-200 space-y-2">
+                                    <label class="block text-xs font-bold text-slate-600 mb-1">تحديد دور الفرق في هذه الجولة:</label>
+                                    <select id="score-team-roles" onchange="swapTeamRoles()" class="w-full p-2.5 bg-slate-50 border border-slate-300 rounded-lg text-xs font-bold text-red-950 focus:ring-2 focus:ring-burgundy focus:outline-none">
+                                        <!-- يتم توليده تلقائياً عند تحميل النموذج -->
+                                    </select>
+                                </div>
+
+                                <!-- Government Team Speaker Selector & Scores -->
+                                <div class="bg-white p-4 rounded-xl border border-slate-200 space-y-4">
+                                    <div class="flex justify-between items-center bg-red-50/50 p-2.5 rounded-lg border-r-4 border-burgundy">
+                                        <span class="font-bold text-red-950">فريق الحكومة</span>
+                                        <span class="text-xs text-burgundy font-medium" id="gov-team-name-label"></span>
+                                    </div>
+                                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                                        <div>
+                                            <label class="block text-xs font-bold text-slate-600 mb-1">المتحدث الأول</label>
+                                            <select id="score-gov-sp1" class="w-full p-2 bg-slate-50 border rounded-lg text-xs" required></select>
+                                            <input type="number" id="score-gov-sp1-marks" placeholder="الدرجة (من 100)" min="50" max="100" class="w-full mt-1.5 p-2 border rounded-lg text-xs text-center" required>
+                                        </div>
+                                        <div>
+                                            <label class="block text-xs font-bold text-slate-600 mb-1">المتحدث الثاني</label>
+                                            <select id="score-gov-sp2" class="w-full p-2 bg-slate-50 border rounded-lg text-xs" required></select>
+                                            <input type="number" id="score-gov-sp2-marks" placeholder="الدرجة (من 100)" min="50" max="100" class="w-full mt-1.5 p-2 border rounded-lg text-xs text-center" required>
+                                        </div>
+                                        <div>
+                                            <label class="block text-xs font-bold text-slate-600 mb-1">المتحدث الثالث</label>
+                                            <select id="score-gov-sp3" class="w-full p-2 bg-slate-50 border rounded-lg text-xs" required></select>
+                                            <input type="number" id="score-gov-sp3-marks" placeholder="الدرجة (من 100)" min="50" max="100" class="w-full mt-1.5 p-2 border rounded-lg text-xs text-center" required>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Opposition Team Speaker Selector & Scores -->
+                                <div class="bg-white p-4 rounded-xl border border-slate-200 space-y-4">
+                                    <div class="flex justify-between items-center bg-red-50/50 p-2.5 rounded-lg border-r-4 border-slate-500">
+                                        <span class="font-bold text-slate-700">فريق المعارضة</span>
+                                        <span class="text-xs text-slate-600 font-medium" id="opp-team-name-label"></span>
+                                    </div>
+                                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                                        <div>
+                                            <label class="block text-xs font-bold text-slate-600 mb-1">المتحدث الأول</label>
+                                            <select id="score-opp-sp1" class="w-full p-2 bg-slate-50 border rounded-lg text-xs" required></select>
+                                            <input type="number" id="score-opp-sp1-marks" placeholder="الدرجة (من 100)" min="50" max="100" class="w-full mt-1.5 p-2 border rounded-lg text-xs text-center" required>
+                                        </div>
+                                        <div>
+                                            <label class="block text-xs font-bold text-slate-600 mb-1">المتحدث الثاني</label>
+                                            <select id="score-opp-sp2" class="w-full p-2 bg-slate-50 border rounded-lg text-xs" required></select>
+                                            <input type="number" id="score-opp-sp2-marks" placeholder="الدرجة (من 100)" min="50" max="100" class="w-full mt-1.5 p-2 border rounded-lg text-xs text-center" required>
+                                        </div>
+                                        <div>
+                                            <label class="block text-xs font-bold text-slate-600 mb-1">المتحدث الثالث</label>
+                                            <select id="score-opp-sp3" class="w-full p-2 bg-slate-50 border rounded-lg text-xs" required></select>
+                                            <input type="number" id="score-opp-sp3-marks" placeholder="الدرجة (من 100)" min="50" max="100" class="w-full mt-1.5 p-2 border rounded-lg text-xs text-center" required>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Consolidated Decision -->
+                                <div class="bg-white p-4 rounded-xl border border-slate-200 space-y-4">
+                                    <h5 class="text-xs font-bold text-amber-600 block border-b pb-2">قرار لجنة التحكيم النهائي</h5>
+                                    
+                                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                        <div>
+                                            <label class="block text-xs font-bold text-slate-600 mb-1">أفضل متحدث</label>
+                                            <select id="score-best-speaker" class="w-full p-2 bg-slate-50 border rounded-lg text-xs" required>
+                                                <!-- Dynamic list loaded from chosen active speakers of both sides -->
+                                            </select>
+                                        </div>
+                                        <div>
+                                            <label class="block text-xs font-bold text-slate-600 mb-1">قرار الحكام</label>
+                                            <select id="score-decision" class="w-full p-2 bg-slate-50 border rounded-lg text-xs" required>
+                                                <option value="3-0">3-0 (إجماع)</option>
+                                                <option value="2-1">2-1 (أغلبية)</option>
+                                            </select>
+                                        </div>
+                                        <div>
+                                            <label class="block text-xs font-bold text-slate-600 mb-1">الفائز</label>
+                                            <select id="score-winner" class="w-full p-2 bg-slate-50 border rounded-lg text-xs" required>
+                                                <option value="gov">الحكومة</option>
+                                                <option value="opp">المعارضة</option>
+                                            </select>
+                                        </div>
+                                        <div>
+                                            <label class="block text-xs font-bold text-slate-600 mb-1">فرق الدرجات</label>
+                                            <input type="number" id="score-diff" placeholder="مثال: 2.5" step="any" min="0" class="w-full p-2 border rounded-lg text-xs text-center" required>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="flex justify-end gap-2">
+                                    <button type="button" onclick="cancelScoring()" class="px-4 py-2 bg-slate-200 text-slate-700 font-bold rounded-lg text-xs">إلغاء</button>
+                                    <button type="submit" class="px-6 py-2 bg-burgundy hover:bg-red-800 text-white font-bold rounded-lg text-xs">اعتماد ونشر النتيجة</button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ================= 3. PUBLIC RESULTS PAGE ================= -->
+        <section id="tab-keputusan" class="tab-content hidden space-y-8">
+            <div class="text-center space-y-2 max-w-xl mx-auto">
+                <h2 class="text-3xl font-extrabold text-red-950">نتائج وجولات البطولة المعتمدة</h2>
+                <p class="text-slate-500 text-sm">يتم عرض النتائج في هذا الجدول تلقائياً فور قيام لجنة التحكيم أو الإدارة باعتمادها ورصدها من البوابة الرسمية.</p>
+            </div>
+
+            <!-- Bracket diagram visualization -->
+            <div class="bg-white p-6 md:p-8 rounded-3xl shadow-md border border-slate-100 overflow-x-auto">
+                <h3 class="text-md font-bold text-slate-800 mb-6 flex items-center gap-2 border-b pb-4">
+                    <i class="fa-solid fa-network-wired text-burgundy"></i> مخطط تدفق المنافسة وجدول الإقصاء
+                </h3>
+                
+                <div class="min-w-[850px] grid grid-cols-3 gap-6 items-center">
+                    <!-- Column 1: Semi-Finals -->
+                    <div class="space-y-8">
+                        <div class="text-xs font-bold text-burgundy text-center border-b pb-2 uppercase tracking-widest">مرحلة نصف النهائي</div>
+                        
+                        <!-- SF 1 Card -->
+                        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4 space-y-2 relative">
+                            <div class="absolute -top-3 right-3 bg-burgundy text-white text-[10px] px-2.5 py-0.5 rounded-full font-bold">نصف النهائي 1</div>
+                            <div class="space-y-1 pt-2 text-xs">
+                                <div class="flex justify-between items-center">
+                                    <span class="font-bold text-slate-700" id="b-sf1-gov-lbl">-</span>
+                                    <span id="b-sf1-gov-status" class="text-[9px] px-2 py-0.5 rounded font-bold bg-slate-200">-</span>
+                                </div>
+                                <div class="flex justify-between items-center">
+                                    <span class="font-bold text-slate-700" id="b-sf1-opp-lbl">-</span>
+                                    <span id="b-sf1-opp-status" class="text-[9px] px-2 py-0.5 rounded font-bold bg-slate-200">-</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- SF 2 Card -->
+                        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4 space-y-2 relative">
+                            <div class="absolute -top-3 right-3 bg-burgundy text-white text-[10px] px-2.5 py-0.5 rounded-full font-bold">نصف النهائي 2</div>
+                            <div class="space-y-1 pt-2 text-xs">
+                                <div class="flex justify-between items-center">
+                                    <span class="font-bold text-slate-700" id="b-sf2-gov-lbl">-</span>
+                                    <span id="b-sf2-gov-status" class="text-[9px] px-2 py-0.5 rounded font-bold bg-slate-200">-</span>
+                                </div>
+                                <div class="flex justify-between items-center">
+                                    <span class="font-bold text-slate-700" id="b-sf2-opp-lbl">-</span>
+                                    <span id="b-sf2-opp-status" class="text-[9px] px-2 py-0.5 rounded font-bold bg-slate-200">-</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Column 2: 3rd / 4th Place -->
+                    <div class="space-y-8">
+                        <div class="text-xs font-bold text-amber-600 text-center border-b pb-2 uppercase tracking-widest">تحديد المركز الثالث والرابع</div>
+                        
+                        <!-- 3rd Place Match Card -->
+                        <div class="bg-amber-50/40 border border-amber-200 rounded-2xl p-4 space-y-2 relative">
+                            <div class="absolute -top-3 right-3 bg-amber-500 text-red-950 text-[10px] px-2.5 py-0.5 rounded-full font-bold">المركز الثالث والرابع</div>
+                            <div class="space-y-1 pt-2 text-xs">
+                                <div class="flex justify-between items-center">
+                                    <span class="font-bold text-slate-700" id="b-t3-gov-lbl">خاسر ن. ن 1</span>
+                                    <span id="b-t3-gov-status" class="text-[9px] px-2 py-0.5 rounded font-bold bg-slate-200">-</span>
+                                </div>
+                                <div class="flex justify-between items-center">
+                                    <span class="font-bold text-slate-700" id="b-t3-opp-lbl">خاسر ن. ن 2</span>
+                                    <span id="b-t3-opp-status" class="text-[9px] px-2 py-0.5 rounded font-bold bg-slate-200">-</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Column 3: Finals -->
+                    <div class="space-y-8">
+                        <div class="text-xs font-bold text-amber-500 text-center border-b pb-2 uppercase tracking-widest">النهائي الكبرى</div>
+                        
+                        <!-- Grand Final Card -->
+                        <div class="bg-gradient-to-br from-amber-500/10 to-amber-500/5 border-2 border-amber-500/30 rounded-2xl p-5 space-y-2 relative">
+                            <div class="absolute -top-3 right-3 bg-amber-500 text-red-950 text-[10px] px-3 py-1 rounded-full font-bold uppercase tracking-widest">النهائي الكبرى</div>
+                            <div class="space-y-2 pt-2 text-xs">
+                                <div class="flex justify-between items-center">
+                                    <span class="font-bold text-slate-800" id="b-final-gov-lbl">فائز ن. ن 1</span>
+                                    <span id="b-final-gov-status" class="text-[9px] px-2 py-0.5 rounded font-bold bg-slate-200">-</span>
+                                </div>
+                                <div class="flex justify-between items-center">
+                                    <span class="font-bold text-slate-800" id="b-final-opp-lbl">فائز ن. ن 2</span>
+                                    <span id="b-final-opp-status" class="text-[9px] px-2 py-0.5 rounded font-bold bg-slate-200">-</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Best Speakers Leaderboard / Ranking (New Requested Feature) -->
+            <div class="bg-white p-6 md:p-8 rounded-3xl shadow-md border border-slate-100">
+                <h3 class="text-md font-bold text-red-950 mb-4 flex items-center gap-2 border-b pb-3">
+                    <i class="fa-solid fa-ranking-star text-amber-500"></i> الترتيب لأفضل متحدثي البطولة
+                </h3>
+                <p class="text-xs text-slate-500 mb-6">يتم تجميع كافة الدرجات الفردية الممنوحة للمتحدثين في جميع الجولات المعتمدة، ثم عرضهم تصاعدياً وتنازلياً بشكل تلقائي.</p>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-sm text-right border-collapse" dir="rtl">
+                        <thead>
+                            <tr class="bg-slate-100 text-slate-700">
+                                <th class="p-3 rounded-r-xl font-bold">المرتبة</th>
+                                <th class="p-3 font-bold">اسم المتناظر</th>
+                                <th class="p-3 font-bold">الفريق</th>
+                                <th class="p-3 rounded-l-xl font-bold text-center">الدرجات</th>
+                            </tr>
+                        </thead>
+                        <tbody id="leaderboard-ranking-body">
+                            <!-- Dynamic Rankings Load -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Published Matches Result Rendering (Specially mimicking image_6026dc.png) -->
+            <div id="approved-results-container" class="space-y-12">
+                <!-- Will render the exact table cards dynamically -->
+            </div>
+        </section>
+
+    </main>
+
+    <!-- RESET SYSTEM CONFIRMATION MODAL -->
+    <div id="reset-confirm-modal" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-900/60 backdrop-blur-sm hidden">
+        <div class="bg-white max-w-md w-full rounded-3xl p-6 shadow-2xl border border-red-200 space-y-6 text-center animate-fadeIn">
+            <div class="inline-flex p-4 bg-red-50 text-red-700 rounded-full">
+                <i class="fa-solid fa-triangle-exclamation text-3xl"></i>
+            </div>
+            <div class="space-y-2">
+                <h3 class="text-xl font-extrabold text-red-950">هل أنت متأكد من إعادة الضبط؟</h3>
+                <p class="text-xs text-slate-500 leading-relaxed">
+                    سيؤدي هذا الإجراء إلى مسح كافة درجات الجولات الأربع المسجلة، وإعادة أسماء المتناظرين والفرق إلى حالتها الافتراضية الأولى بالكامل. لا يمكن التراجع عن هذا الإجراء!
+                </p>
+            </div>
+            <div class="flex gap-3 justify-center">
+                <button onclick="cancelResetModal()" class="px-5 py-2.5 bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold rounded-xl text-xs transition">
+                    إلغاء
+                </button>
+                <button onclick="executeSystemReset()" class="px-6 py-2.5 bg-red-600 hover:bg-red-700 text-white font-bold rounded-xl text-xs transition shadow-md">
+                    تأكيد المسح وإعادة الضبط
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- TOAST MODAL -->
+    <div id="toast-modal" class="fixed bottom-5 left-5 z-50 transform translate-y-20 opacity-0 transition-all duration-300 pointer-events-none">
+        <div class="bg-red-950 text-white px-6 py-3.5 rounded-2xl shadow-2xl flex items-center gap-3 border border-amber-500">
+            <span id="toast-icon" class="text-amber-500 text-lg"><i class="fa-solid fa-circle-check"></i></span>
+            <span id="toast-message" class="text-sm font-semibold">تنبيه النظام</span>
+        </div>
+    </div>
+
+
+    <!-- ================= JAVASCRIPT LOGIC ================= -->
+    <script>
+        // Default 4 teams participating with EXACTLY 5 debaters each as per requested format
+        let defaultTeams = [
+            {
+                id: 't1',
+                name: 'الفاتح',
+                players: ['أحمد السعدي', 'ياسر المنصوري', 'علي الجابر', 'سعد الشريف', 'عمر فاروق']
+            },
+            {
+                id: 't2',
+                name: 'الخوارزمي',
+                players: ['محمد الكندري', 'إسماعيل المطيري', 'عبد الله العلي', 'فهد الباز', 'يحيى الرشيد']
+            },
+            {
+                id: 't3',
+                name: 'ابن سينا',
+                players: ['خالد الهاشمي', 'طارق الحربي', 'بلال الدوسري', 'حمزة الزين', 'سليمان فؤاد']
+            },
+            {
+                id: 't4',
+                name: 'الغزالي',
+                players: ['عثمان الحامد', 'أنس المطوع', 'معاذ السهلي', 'مصطفى البدوي', 'زكريا رجب']
+            }
+        ];
+
+        // 4 matches definition: 2 Semi-Finals, 1 Third-Place play-off, 1 Grand Final
+        let defaultMatches = {
+            sf1: {
+                id: 'sf1',
+                name: 'نصف النهائي الأول',
+                gov: 't1', // Al-Fatih
+                opp: 't2', // Al-Khwarizmi
+                scores: null // populated upon update/publish
+            },
+            sf2: {
+                id: 'sf2',
+                name: 'نصف النهائي الثاني',
+                gov: 't3', // Ibn Sina
+                opp: 't4', // Al-Ghazali
+                scores: null
+            },
+            t3: {
+                id: 't3',
+                name: 'تحديد المركز الثالث والرابع',
+                gov: null, // Loser of SF1
+                opp: null, // Loser of SF2
+                scores: null
+            },
+            finals: {
+                id: 'finals',
+                name: 'المباراة النهائية الكبرى',
+                gov: null, // Winner of SF1
+                opp: null, // Winner of SF2
+                scores: null
+            }
+        };
+
+        let dbTeams = [];
+        let dbMatches = {};
+        let isJuryUnlocked = false;
+
+        function initApp() {
+            const savedTeams = localStorage.getItem('tunaz26_teams');
+            const savedMatches = localStorage.getItem('tunaz26_matches');
+
+            if (savedTeams) {
+                dbTeams = JSON.parse(savedTeams);
+            } else {
+                dbTeams = JSON.parse(JSON.stringify(defaultTeams));
+                localStorage.setItem('tunaz26_teams', JSON.stringify(dbTeams));
+            }
+
+            if (savedMatches) {
+                dbMatches = JSON.parse(savedMatches);
+            } else {
+                dbMatches = JSON.parse(JSON.stringify(defaultMatches));
+                localStorage.setItem('tunaz26_matches', JSON.stringify(dbMatches));
+            }
+
+            renderTeamEditors();
+            renderBracketBoard();
+            renderPublicResults();
+            updateMatchSelectorList();
+            renderRankingsLeaderboard();
+        }
+
+        function saveStateToLocal() {
+            localStorage.setItem('tunaz26_teams', JSON.stringify(dbTeams));
+            localStorage.setItem('tunaz26_matches', JSON.stringify(dbMatches));
+        }
+
+        function switchTab(tabId) {
+            document.querySelectorAll('.tab-content').forEach(el => el.classList.add('hidden'));
+            document.getElementById(`tab-${tabId}`).classList.remove('hidden');
+
+            document.querySelectorAll('.tab-btn').forEach(btn => {
+                btn.classList.remove('bg-white/20', 'text-white', 'shadow-inner');
+                btn.classList.add('hover:bg-white/10', 'text-red-100');
+            });
+            document.getElementById(`btn-${tabId}`).classList.add('bg-white/20', 'text-white', 'shadow-inner');
+            document.getElementById(`btn-${tabId}`).classList.remove('hover:bg-white/10', 'text-red-100');
+
+            if (tabId === 'juri') {
+                updateJuryViewState();
+            } else if (tabId === 'keputusan') {
+                renderBracketBoard();
+                renderPublicResults();
+                renderRankingsLeaderboard();
+            }
+        }
+
+        function unlockJury() {
+            const pin = document.getElementById('juri-pass-input').value;
+            if (pin === 'tunaz2026') {
+                isJuryUnlocked = true;
+                document.getElementById('juri-pass-input').value = '';
+                showToast('تم التحقق والدخول بنجاح!', 'success');
+                updateJuryViewState();
+            } else {
+                showToast('كلمة المرور غير صحيحة!', 'error');
+            }
+        }
+
+        function lockJury() {
+            isJuryUnlocked = false;
+            showToast('تم تسجيل الخروج بنجاح.', 'info');
+            updateJuryViewState();
+        }
+
+        function updateJuryViewState() {
+            if (isJuryUnlocked) {
+                document.getElementById('juri-lock-screen').classList.add('hidden');
+                document.getElementById('juri-dashboard').classList.remove('hidden');
+                updateMatchSelectorList();
+            } else {
+                document.getElementById('juri-lock-screen').classList.remove('hidden');
+                document.getElementById('juri-dashboard').classList.add('hidden');
+            }
+        }
+
+        function renderTeamEditors() {
+            const container = document.getElementById('team-editors-container');
+            container.innerHTML = '';
+
+            dbTeams.forEach((team, teamIdx) => {
+                let playersHTML = '';
+                team.players.forEach((player, playerIdx) => {
+                    playersHTML += `
+                        <div>
+                            <label class="block text-[10px] font-bold text-slate-400 mb-1">المتحدث ${playerIdx + 1}</label>
+                            <input type="text" value="${player}" id="edit-team-${teamIdx}-player-${playerIdx}" class="w-full px-3 py-1.5 bg-slate-50 border rounded-lg text-xs font-semibold focus:ring-1 focus:ring-burgundy focus:outline-none">
+                        </div>
+                    `;
+                });
+
+                container.innerHTML += `
+                    <div class="p-5 bg-slate-50 rounded-2xl border border-slate-200 space-y-4">
+                        <div class="border-b pb-2">
+                            <label class="block text-[10px] font-bold text-burgundy mb-1">اسم الفريق</label>
+                            <input type="text" value="${team.name}" id="edit-team-${teamIdx}-name" class="w-full px-3 py-2 bg-white border border-slate-300 rounded-lg text-xs font-bold text-red-950 focus:ring-2 focus:ring-burgundy focus:outline-none">
+                        </div>
+                        <div class="space-y-2">
+                            <span class="text-[11px] font-black text-slate-600 block"><i class="fa-solid fa-users text-amber-500 ml-1"></i> المتناظرون:</span>
+                            <div class="grid grid-cols-1 gap-2">
+                                ${playersHTML}
+                            </div>
+                        </div>
+                    </div>
+                `;
+            });
+        }
+
+        function saveTeams() {
+            dbTeams.forEach((team, teamIdx) => {
+                const nameInput = document.getElementById(`edit-team-${teamIdx}-name`);
+                if (nameInput && nameInput.value.trim() !== '') {
+                    team.name = nameInput.value.trim();
+                }
+
+                team.players.forEach((player, playerIdx) => {
+                    const playerInput = document.getElementById(`edit-team-${teamIdx}-player-${playerIdx}`);
+                    if (playerInput && playerInput.value.trim() !== '') {
+                        team.players[playerIdx] = playerInput.value.trim();
+                    }
+                });
+            });
+
+            saveStateToLocal();
+            showToast('تم حفظ تعديلات الفرق والمتحدثين بنجاح!', 'success');
+            renderTeamEditors();
+            renderBracketBoard();
+            renderPublicResults();
+            updateMatchSelectorList();
+            renderRankingsLeaderboard();
+        }
+
+        function updateMatchSelectorList() {
+            const container = document.getElementById('match-selector-list');
+            if (!container) return;
+            container.innerHTML = '';
+
+            Object.values(dbMatches).forEach(match => {
+                const isScored = match.scores !== null;
+                const govT = dbTeams.find(t => t.id === match.gov);
+                const oppT = dbTeams.find(t => t.id === match.opp);
+
+                let namesStr = '';
+                if (govT && oppT) {
+                    namesStr = `${govT.name} ضد ${oppT.name}`;
+                } else {
+                    namesStr = 'بانتظار تأهل الفرق';
+                }
+
+                let btnClass = isScored ? 'border-emerald-500 bg-emerald-50/50 hover:bg-emerald-100 text-emerald-800' : 'border-slate-200 hover:bg-slate-100 text-slate-700';
+                let indicator = isScored ? '<span class="text-[10px] bg-emerald-600 text-white px-2 py-0.5 rounded-full font-bold">معتمد ومكتمل</span>' : '<span class="text-[10px] bg-amber-500 text-white px-2 py-0.5 rounded-full font-bold">بانتظار التحديث</span>';
+
+                container.innerHTML += `
+                    <button type="button" onclick="loadScoringForm('${match.id}')" ${(!match.gov || !match.opp) ? 'disabled' : ''} class="w-full p-4 border rounded-xl text-right transition flex flex-col justify-between items-start gap-2 disabled:opacity-50 disabled:cursor-not-allowed ${btnClass}">
+                        <div class="flex justify-between items-center w-full">
+                            <span class="text-xs font-black text-slate-800">${match.name}</span>
+                            ${indicator}
+                        </div>
+                        <span class="text-[11px] font-bold text-slate-500">${namesStr}</span>
+                    </button>
+                `;
+            });
+        }
+
+        function loadScoringForm(matchId) {
+            const match = dbMatches[matchId];
+            if (!match || !match.gov || !match.opp) return;
+
+            document.getElementById('scoring-form-panel').classList.remove('hidden');
+            document.getElementById('current-form-match-id').value = matchId;
+            document.getElementById('scoring-panel-title').innerText = `تحديث ورصد: ${match.name}`;
+
+            // حفظ التوزيع الأصلي للفرق لاستخدامه كمرجع مستقر
+            if (!match.originalGov) {
+                match.originalGov = match.gov;
+                match.originalOpp = match.opp;
+            }
+
+            const teamA = dbTeams.find(t => t.id === match.originalGov);
+            const teamB = dbTeams.find(t => t.id === match.originalOpp);
+
+            // ملء منسدل توزيع الأدوار
+            const rolesSelect = document.getElementById('score-team-roles');
+            rolesSelect.innerHTML = `
+                <option value="normal" ${match.gov === teamA.id ? 'selected' : ''}>الحكومة: ${teamA.name} | المعارضة: ${teamB.name}</option>
+                <option value="swapped" ${match.gov === teamB.id ? 'selected' : ''}>الحكومة: ${teamB.name} | المعارضة: ${teamA.name}</option>
+            `;
+
+            // تحديث واجهة المتحدثين بناءً على الدور النشط حالياً
+            updateScoringSpeakers(match.gov, match.opp);
+
+            // إعداد مستمعين لتغيير الأسماء ديناميكياً
+            const govDropdowns = ['score-gov-sp1', 'score-gov-sp2', 'score-gov-sp3'];
+            const oppDropdowns = ['score-opp-sp1', 'score-opp-sp2', 'score-opp-sp3'];
+            const allSelects = [...govDropdowns, ...oppDropdowns];
+            allSelects.forEach(id => {
+                document.getElementById(id).addEventListener('change', syncBestSpeakerSelector);
+            });
+
+            // الحساب التلقائي لفروق الدرجات
+            const scoreInputs = [
+                'score-gov-sp1-marks', 'score-gov-sp2-marks', 'score-gov-sp3-marks',
+                'score-opp-sp1-marks', 'score-opp-sp2-marks', 'score-opp-sp3-marks'
+            ];
+            scoreInputs.forEach(id => {
+                document.getElementById(id).addEventListener('input', autoCalculateDiffAndWinner);
+            });
+
+            // استعادة القيم السابقة في حال كانت الجولة مرصودة مسبقاً
+            if (match.scores) {
+                document.getElementById('score-gov-sp1').value = match.scores.govSp1;
+                document.getElementById('score-gov-sp1-marks').value = match.scores.govSp1Marks;
+                document.getElementById('score-gov-sp2').value = match.scores.govSp2;
+                document.getElementById('score-gov-sp2-marks').value = match.scores.govSp2Marks;
+                document.getElementById('score-gov-sp3').value = match.scores.govSp3;
+                document.getElementById('score-gov-sp3-marks').value = match.scores.govSp3Marks;
+
+                document.getElementById('score-opp-sp1').value = match.scores.oppSp1;
+                document.getElementById('score-opp-sp1-marks').value = match.scores.oppSp1Marks;
+                document.getElementById('score-opp-sp2').value = match.scores.oppSp2;
+                document.getElementById('score-opp-sp2-marks').value = match.scores.oppSp2Marks;
+                document.getElementById('score-opp-sp3').value = match.scores.oppSp3;
+                document.getElementById('score-opp-sp3-marks').value = match.scores.oppSp3Marks;
+
+                syncBestSpeakerSelector();
+
+                document.getElementById('score-best-speaker').value = match.scores.bestSpeaker;
+                document.getElementById('score-decision').value = match.scores.decision;
+                document.getElementById('score-winner').value = match.scores.winner;
+                document.getElementById('score-diff').value = match.scores.scoreDiff;
+            } else {
+                scoreInputs.forEach(id => {
+                    document.getElementById(id).value = '';
+                });
+                document.getElementById('score-diff').value = '';
+            }
+
+            document.getElementById('scoring-form-panel').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function swapTeamRoles() {
+            const matchId = document.getElementById('current-form-match-id').value;
+            const match = dbMatches[matchId];
+            const teamAId = match.originalGov;
+            const teamBId = match.originalOpp;
+            const val = document.getElementById('score-team-roles').value;
+            
+            if (val === 'normal') {
+                updateScoringSpeakers(teamAId, teamBId);
+            } else {
+                updateScoringSpeakers(teamBId, teamAId);
+            }
+        }
+
+        function updateScoringSpeakers(govId, oppId) {
+            const govTeam = dbTeams.find(t => t.id === govId);
+            const oppTeam = dbTeams.find(t => t.id === oppId);
+
+            document.getElementById('gov-team-name-label').innerText = govTeam.name;
+            document.getElementById('opp-team-name-label').innerText = oppTeam.name;
+
+            // تحديث خطباء الحكومة
+            const govDropdowns = ['score-gov-sp1', 'score-gov-sp2', 'score-gov-sp3'];
+            govDropdowns.forEach((id, idx) => {
+                const el = document.getElementById(id);
+                el.innerHTML = '';
+                govTeam.players.forEach(p => {
+                    const isSelected = govTeam.players[idx] === p ? 'selected' : '';
+                    el.innerHTML += `<option value="${p}" ${isSelected}>${p}</option>`;
+                });
+            });
+
+            // تحديث خطباء المعارضة
+            const oppDropdowns = ['score-opp-sp1', 'score-opp-sp2', 'score-opp-sp3'];
+            oppDropdowns.forEach((id, idx) => {
+                const el = document.getElementById(id);
+                el.innerHTML = '';
+                oppTeam.players.forEach(p => {
+                    const isSelected = oppTeam.players[idx] === p ? 'selected' : '';
+                    el.innerHTML += `<option value="${p}" ${isSelected}>${p}</option>`;
+                });
+            });
+
+            syncBestSpeakerSelector();
+        }
+
+        function syncBestSpeakerSelector() {
+            const bestSpSelect = document.getElementById('score-best-speaker');
+            const prevVal = bestSpSelect.value;
+            bestSpSelect.innerHTML = '';
+
+            const chosenSpeakers = [
+                document.getElementById('score-gov-sp1').value,
+                document.getElementById('score-gov-sp2').value,
+                document.getElementById('score-gov-sp3').value,
+                document.getElementById('score-opp-sp1').value,
+                document.getElementById('score-opp-sp2').value,
+                document.getElementById('score-opp-sp3').value
+            ];
+
+            chosenSpeakers.forEach(sp => {
+                if (sp) {
+                    const isSelected = sp === prevVal ? 'selected' : '';
+                    bestSpSelect.innerHTML += `<option value="${sp}" ${isSelected}>${sp}</option>`;
+                }
+            });
+        }
+
+        function autoCalculateDiffAndWinner() {
+            const g1 = parseFloat(document.getElementById('score-gov-sp1-marks').value) || 0;
+            const g2 = parseFloat(document.getElementById('score-gov-sp2-marks').value) || 0;
+            const g3 = parseFloat(document.getElementById('score-gov-sp3-marks').value) || 0;
+
+            const o1 = parseFloat(document.getElementById('score-opp-sp1-marks').value) || 0;
+            const o2 = parseFloat(document.getElementById('score-opp-sp2-marks').value) || 0;
+            const o3 = parseFloat(document.getElementById('score-opp-sp3-marks').value) || 0;
+
+            const totalGov = g1 + g2 + g3;
+            const totalOpp = o1 + o2 + o3;
+
+            if (totalGov > 0 && totalOpp > 0) {
+                // Keep float precision up to 2 decimals
+                const diff = Math.abs(totalGov - totalOpp);
+                document.getElementById('score-diff').value = Number(diff.toFixed(2));
+                
+                if (totalGov > totalOpp) {
+                    document.getElementById('score-winner').value = 'gov';
+                } else if (totalOpp > totalGov) {
+                    document.getElementById('score-winner').value = 'opp';
+                }
+            }
+        }
+
+        function cancelScoring() {
+            document.getElementById('scoring-form-panel').classList.add('hidden');
+            document.getElementById('scoring-form').reset();
+            showToast('تم إلغاء عملية التقييم.', 'info');
+        }
+
+        function submitScores(e) {
+            e.preventDefault();
+            const matchId = document.getElementById('current-form-match-id').value;
+            const match = dbMatches[matchId];
+
+            // تطبيق دور الفريق المحدد في النموذج على كائن المواجهة الفعلي
+            const rolesVal = document.getElementById('score-team-roles').value;
+            if (rolesVal === 'normal') {
+                match.gov = match.originalGov;
+                match.opp = match.originalOpp;
+            } else {
+                match.gov = match.originalOpp;
+                match.opp = match.originalGov;
+            }
+
+            match.scores = {
+                govSp1: document.getElementById('score-gov-sp1').value,
+                govSp1Marks: parseFloat(document.getElementById('score-gov-sp1-marks').value),
+                govSp2: document.getElementById('score-gov-sp2').value,
+                govSp2Marks: parseFloat(document.getElementById('score-gov-sp2-marks').value),
+                govSp3: document.getElementById('score-gov-sp3').value,
+                govSp3Marks: parseFloat(document.getElementById('score-gov-sp3-marks').value),
+
+                oppSp1: document.getElementById('score-opp-sp1').value,
+                oppSp1Marks: parseFloat(document.getElementById('score-opp-sp1-marks').value),
+                oppSp2: document.getElementById('score-opp-sp2').value,
+                oppSp2Marks: parseFloat(document.getElementById('score-opp-sp2-marks').value),
+                oppSp3: document.getElementById('score-opp-sp3').value,
+                oppSp3Marks: parseFloat(document.getElementById('score-opp-sp3-marks').value),
+
+                bestSpeaker: document.getElementById('score-best-speaker').value,
+                decision: document.getElementById('score-decision').value,
+                winner: document.getElementById('score-winner').value,
+                scoreDiff: parseFloat(document.getElementById('score-diff').value)
+            };
+
+            // ترحيل الفرق الفائزة للمخطط
+            propagateBracketProgression();
+
+            saveStateToLocal();
+            showToast('تم تحديث واعتماد ونشر نتيجة الجولة بنجاح للجمهور!', 'success');
+            document.getElementById('scoring-form-panel').classList.add('hidden');
+            
+            updateMatchSelectorList();
+            renderBracketBoard();
+            renderPublicResults();
+            renderRankingsLeaderboard();
+        }
+
+        function propagateBracketProgression() {
+            const sf1 = dbMatches.sf1;
+            const sf2 = dbMatches.sf2;
+
+            if (sf1.scores && sf2.scores) {
+                // SF 1 outcome
+                const sf1Win = sf1.scores.winner === 'gov' ? sf1.gov : sf1.opp;
+                const sf1Lose = sf1.scores.winner === 'gov' ? sf1.opp : sf1.gov;
+
+                // SF 2 outcome
+                const sf2Win = sf2.scores.winner === 'gov' ? sf2.gov : sf2.opp;
+                const sf2Lose = sf2.scores.winner === 'gov' ? sf2.opp : sf2.gov;
+
+                // Propagate Third Place
+                dbMatches.t3.gov = sf1Lose;
+                dbMatches.t3.opp = sf2Lose;
+
+                // Propagate Finals
+                dbMatches.finals.gov = sf1Win;
+                dbMatches.finals.opp = sf2Win;
+            }
+        }
+
+
+        // ================= BRACKETS RENDERING =================
+        function renderBracketBoard() {
+            const updateRow = (matchId, prefix) => {
+                const match = dbMatches[matchId];
+                const govLbl = document.getElementById(`b-${prefix}-gov-lbl`);
+                const oppLbl = document.getElementById(`b-${prefix}-opp-lbl`);
+                const govStatus = document.getElementById(`b-${prefix}-gov-status`);
+                const oppStatus = document.getElementById(`b-${prefix}-opp-status`);
+
+                const teamGov = dbTeams.find(t => t.id === match.gov);
+                const teamOpp = dbTeams.find(t => t.id === match.opp);
+
+                if (teamGov) {
+                    govLbl.innerText = teamGov.name;
+                    if (match.scores) {
+                        govStatus.innerText = match.scores.winner === 'gov' ? 'فائز' : 'خاسر';
+                        govStatus.className = match.scores.winner === 'gov' ? 'text-[9px] px-2 py-0.5 rounded font-bold bg-emerald-100 text-emerald-700' : 'text-[9px] px-2 py-0.5 rounded font-bold bg-red-100 text-red-700';
+                    } else {
+                        govStatus.innerText = 'بانتظار اللعب';
+                        govStatus.className = 'text-[9px] px-2 py-0.5 rounded font-bold bg-amber-100 text-amber-600';
+                    }
+                } else {
+                    govLbl.innerText = matchId === 't3' ? 'خاسر نصف النهائي 1' : (matchId === 'finals' ? 'فائز نصف النهائي 1' : 'بانتظار التأهل');
+                    govStatus.innerText = '-';
+                    govStatus.className = 'text-[9px] px-2 py-0.5 rounded font-bold bg-slate-200 text-slate-500';
+                }
+
+                if (teamOpp) {
+                    oppLbl.innerText = teamOpp.name;
+                    if (match.scores) {
+                        oppStatus.innerText = match.scores.winner === 'opp' ? 'فائز' : 'خاسر';
+                        oppStatus.className = match.scores.winner === 'opp' ? 'text-[9px] px-2 py-0.5 rounded font-bold bg-emerald-100 text-emerald-700' : 'text-[9px] px-2 py-0.5 rounded font-bold bg-red-100 text-red-700';
+                    } else {
+                        oppStatus.innerText = 'بانتظار اللعب';
+                        oppStatus.className = 'text-[9px] px-2 py-0.5 rounded font-bold bg-amber-100 text-amber-600';
+                    }
+                } else {
+                    oppLbl.innerText = matchId === 't3' ? 'خاسر نصف النهائي 2' : (matchId === 'finals' ? 'فائز نصف النهائي 2' : 'بانتظار التأهل');
+                    oppStatus.innerText = '-';
+                    oppStatus.className = 'text-[9px] px-2 py-0.5 rounded font-bold bg-slate-200 text-slate-500';
+                }
+            };
+
+            updateRow('sf1', 'sf1');
+            updateRow('sf2', 'sf2');
+            updateRow('t3', 't3');
+            updateRow('finals', 'final');
+        }
+
+
+        // ================= PUBLIC RESULTS BOARD (With accurate image_6026dc.png formatting) =================
+        function renderPublicResults() {
+            const container = document.getElementById('approved-results-container');
+            container.innerHTML = '';
+
+            let totalPublished = 0;
+
+            Object.values(dbMatches).forEach(match => {
+                if (match.scores) {
+                    totalPublished++;
+                    const govTeam = dbTeams.find(t => t.id === match.gov);
+                    const oppTeam = dbTeams.find(t => t.id === match.opp);
+                    const sc = match.scores;
+
+                    // Compute which team the best speaker belongs to to position them elegantly
+                    const isBestSpeakerGov = govTeam.players.includes(sc.bestSpeaker);
+
+                    // Parse the decision format (e.g. "3-0" or "2-1") to dynamically map to winner & loser boxes
+                    const decParts = (sc.decision || "3-0").split('-');
+                    const winnerVotes = decParts[0] || "3";
+                    const loserVotes = decParts[1] || "0";
+                    const govDecisionVal = sc.winner === 'gov' ? winnerVotes : loserVotes;
+                    const oppDecisionVal = sc.winner === 'opp' ? winnerVotes : loserVotes;
+
+                    container.innerHTML += `
+                        <div class="border-2 border-burgundy/15 rounded-3xl overflow-hidden shadow-2xl bg-white p-6 max-w-2xl mx-auto space-y-6 relative">
+                            <!-- Curved Folded Ribbon Header style matching image_6026dc.png ribbon shadow corners -->
+                            <div class="relative bg-gradient-to-r from-red-800 to-red-950 text-white text-center py-3.5 px-8 rounded-xl shadow-lg font-bold text-lg tracking-wide max-w-sm mx-auto ribbon-header">
+                                نتيجة ${match.name}
+                            </div>
+                            
+                            <!-- Elegant Arabic Table matching image_6026dc.png precisely -->
+                            <div class="overflow-x-auto pt-2">
+                                <table class="w-full border-collapse" dir="rtl">
+                                    <thead>
+                                        <tr>
+                                            <th class="w-1/3"></th>
+                                            <th class="bg-burgundy text-white py-3.5 px-4 text-center font-extrabold text-base rounded-r-2xl border-l border-white/20">الحكومة (${govTeam.name})</th>
+                                            <th class="bg-burgundy text-white py-3.5 px-4 text-center font-extrabold text-base rounded-l-2xl">المعارضة (${oppTeam.name})</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr class="h-3"></tr> <!-- Spacer -->
+                                        <!-- Best Speaker Row (أفضل متحدث) -->
+                                        <tr>
+                                            <td class="bg-pink-light text-red-950 font-black p-4 text-center rounded-r-xl text-sm shadow-sm">أفضل متحدث</td>
+                                            <td class="bg-slate-50 p-4 text-center border-l border-slate-200 font-bold text-slate-800 text-sm">
+                                                ${isBestSpeakerGov ? `<div class="text-burgundy"><i class="fa-solid fa-microphone-lines text-amber-500 ml-1.5"></i> ${sc.bestSpeaker}</div>` : '-'}
+                                            </td>
+                                            <td class="bg-slate-50 p-4 text-center font-bold text-slate-800 text-sm rounded-l-xl">
+                                                ${!isBestSpeakerGov ? `<div class="text-burgundy"><i class="fa-solid fa-microphone-lines text-amber-500 ml-1.5"></i> ${sc.bestSpeaker}</div>` : '-'}
+                                            </td>
+                                        </tr>
+                                        <tr class="h-3"></tr>
+                                        <!-- Score Difference Row (فرق الدرجات) (Outputs only raw float number) -->
+                                        <tr>
+                                            <td class="bg-pink-light text-red-950 font-black p-4 text-center rounded-r-xl text-sm shadow-sm">فرق الدرجات</td>
+                                            <td colspan="2" class="bg-slate-50 p-4 text-center font-black text-base text-burgundy rounded-l-xl">
+                                                ${sc.scoreDiff}
+                                            </td>
+                                        </tr>
+                                        <tr class="h-3"></tr>
+                                        <!-- Judges' Decision Row (قرار الحكام) (Fills winning side with win vote, loser with oppose vote) -->
+                                        <tr>
+                                            <td class="bg-pink-light text-red-950 font-black p-4 text-center rounded-r-xl text-sm shadow-sm">قرار الحكام</td>
+                                            <td class="bg-slate-50 p-4 text-center border-l border-slate-200 font-bold text-slate-800 text-sm">
+                                                ${govDecisionVal}
+                                            </td>
+                                            <td class="bg-slate-50 p-4 text-center font-bold text-slate-800 text-sm rounded-l-xl">
+                                                ${oppDecisionVal}
+                                            </td>
+                                        </tr>
+                                        <tr class="h-3"></tr>
+                                        <!-- Winner Row (الفائز) -->
+                                        <tr>
+                                            <td class="bg-pink-light text-red-950 font-black p-4 text-center rounded-r-xl text-sm shadow-sm">الفائز</td>
+                                            <td class="bg-slate-50 p-4 text-center border-l border-slate-200 font-black text-sm">
+                                                ${sc.winner === 'gov' ? '<span class="text-emerald-600 bg-emerald-50 px-4 py-1.5 rounded-full border border-emerald-200 inline-block text-base"><i class="fa-solid fa-medal"></i></span>' : '-'}
+                                            </td>
+                                            <td class="bg-slate-50 p-4 text-center font-black text-sm rounded-l-xl">
+                                                ${sc.winner === 'opp' ? '<span class="text-emerald-600 bg-emerald-50 px-4 py-1.5 rounded-full border border-emerald-200 inline-block text-base"><i class="fa-solid fa-medal"></i></span>' : '-'}
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    `;
+                }
+            });
+
+            if (totalPublished === 0) {
+                container.innerHTML = `
+                    <div class="max-w-md mx-auto p-12 text-center bg-white border border-dashed rounded-3xl text-slate-400 shadow-sm space-y-4">
+                        <i class="fa-solid fa-hourglass-start text-4xl text-amber-500 animate-spin"></i>
+                        <h4 class="font-bold text-lg text-red-950">النتائج معلقة حالياً</h4>
+                        <p class="text-xs leading-relaxed text-slate-500">النتائج لا تظهر تلقائياً إلا بعد رصدها وحفظها من لوحة تحكيم بوابة الإدارة بنجاح.</p>
+                    </div>
+                `;
+            }
+        }
+
+
+        // ================= RANKINGS LEADERBOARD GENERATION (New Requested Feature) =================
+        function renderRankingsLeaderboard() {
+            const tbody = document.getElementById('leaderboard-ranking-body');
+            if (!tbody) return;
+            tbody.innerHTML = '';
+
+            let speakerData = {};
+
+            // Initialize all speakers from registered teams
+            dbTeams.forEach(team => {
+                team.players.forEach(playerName => {
+                    speakerData[playerName] = {
+                        name: playerName,
+                        team: team.name,
+                        totalScore: 0,
+                        matchCount: 0
+                    };
+                });
+            });
+
+            // Traverse matches that have been submitted/published
+            Object.values(dbMatches).forEach(match => {
+                if (match.scores) {
+                    const sc = match.scores;
+                    
+                    // Government side
+                    if (speakerData[sc.govSp1]) {
+                        speakerData[sc.govSp1].totalScore += sc.govSp1Marks;
+                        speakerData[sc.govSp1].matchCount += 1;
+                    }
+                    if (speakerData[sc.govSp2]) {
+                        speakerData[sc.govSp2].totalScore += sc.govSp2Marks;
+                        speakerData[sc.govSp2].matchCount += 1;
+                    }
+                    if (speakerData[sc.govSp3]) {
+                        speakerData[sc.govSp3].totalScore += sc.govSp3Marks;
+                        speakerData[sc.govSp3].matchCount += 1;
+                    }
+
+                    // Opposition side
+                    if (speakerData[sc.oppSp1]) {
+                        speakerData[sc.oppSp1].totalScore += sc.oppSp1Marks;
+                        speakerData[sc.oppSp1].matchCount += 1;
+                    }
+                    if (speakerData[sc.oppSp2]) {
+                        speakerData[sc.oppSp2].totalScore += sc.oppSp2Marks;
+                        speakerData[sc.oppSp2].matchCount += 1;
+                    }
+                    if (speakerData[sc.oppSp3]) {
+                        speakerData[sc.oppSp3].totalScore += sc.oppSp3Marks;
+                        speakerData[sc.oppSp3].matchCount += 1;
+                    }
+                }
+            });
+
+            // Convert to array, calculate averages, filter for players who actually participated
+            let rankedSpeakers = Object.values(speakerData)
+                .filter(sp => sp.matchCount > 0)
+                .map(sp => {
+                    const avg = sp.totalScore / sp.matchCount;
+                    return {
+                        name: sp.name,
+                        team: sp.team,
+                        average: parseFloat(avg.toFixed(2))
+                    };
+                });
+
+            // Sort descending by average score
+            rankedSpeakers.sort((a, b) => b.average - a.average);
+
+            if (rankedSpeakers.length === 0) {
+                tbody.innerHTML = `
+                    <tr>
+                        <td colspan="4" class="p-6 text-center text-slate-400 text-xs font-semibold leading-relaxed">
+                            بانتظار رصد نتائج الجولات من قبل لجنة التحكيم لإنشاء لائحة الترتيب لأفضل متحدثي البطولة.
+                        </td>
+                    </tr>
+                `;
+                return;
+            }
+
+            rankedSpeakers.forEach((sp, idx) => {
+                let badgeClass = "bg-slate-100 text-slate-700";
+                let badgeIcon = "";
+
+                if (idx === 0) {
+                    badgeClass = "bg-amber-100 text-amber-800 border border-amber-200 font-extrabold";
+                    badgeIcon = '<i class="fa-solid fa-crown text-amber-500 ml-1"></i>';
+                } else if (idx === 1) {
+                    badgeClass = "bg-slate-200 text-slate-800 font-extrabold";
+                    badgeIcon = '<i class="fa-solid fa-medal text-slate-400 ml-1"></i>';
+                } else if (idx === 2) {
+                    badgeClass = "bg-amber-50 text-amber-700 border border-amber-100 font-bold";
+                    badgeIcon = '<i class="fa-solid fa-medal text-amber-600 ml-1"></i>';
+                }
+
+                tbody.innerHTML += `
+                    <tr class="border-b border-slate-100 hover:bg-slate-50 transition duration-150">
+                        <td class="p-3">
+                            <span class="inline-flex items-center justify-center w-8 h-8 rounded-xl text-xs font-bold ${badgeClass}">
+                                ${badgeIcon || (idx + 1)}
+                            </span>
+                        </td>
+                        <td class="p-3 font-bold text-slate-800 text-xs">${sp.name}</td>
+                        <td class="p-3 text-slate-500 text-xs">${sp.team}</td>
+                        <td class="p-3 text-center text-xs">
+                            <span class="bg-red-50 text-burgundy font-extrabold px-3 py-1 rounded-lg border border-red-100">
+                                ${sp.average}
+                            </span>
+                        </td>
+                    </tr>
+                `;
+            });
+        }
+
+
+        // ================= SYSTEM RESET FUNCTIONS =================
+        function triggerResetModal() {
+            document.getElementById('reset-confirm-modal').classList.remove('hidden');
+        }
+
+        function cancelResetModal() {
+            document.getElementById('reset-confirm-modal').classList.add('hidden');
+        }
+
+        function executeSystemReset() {
+            // Clear local storage entries
+            localStorage.removeItem('tunaz26_teams');
+            localStorage.removeItem('tunaz26_matches');
+
+            // Reset local variables
+            dbTeams = JSON.parse(JSON.stringify(defaultTeams));
+            dbMatches = JSON.parse(JSON.stringify(defaultMatches));
+
+            // Persist empty defaults to local storage
+            saveStateToLocal();
+
+            // Hide Confirmation Overlay
+            cancelResetModal();
+
+            // Re-render view states
+            initApp();
+
+            // Hide details forms if they were open
+            document.getElementById('scoring-form-panel').classList.add('hidden');
+            document.getElementById('scoring-form').reset();
+
+            // Notify user
+            showToast('تمت إعادة ضبط وتصفير المنظومة وقواعد البيانات بنجاح!', 'success');
+        }
+
+
+        // ================= TOAST SYSTEM =================
+        function showToast(message, type = 'success') {
+            const toast = document.getElementById('toast-modal');
+            const msgEl = document.getElementById('toast-message');
+            const iconEl = document.getElementById('toast-icon');
+
+            msgEl.innerText = message;
+            
+            if (type === 'success') {
+                iconEl.innerHTML = '<i class="fa-solid fa-circle-check text-emerald-500"></i>';
+            } else if (type === 'error') {
+                iconEl.innerHTML = '<i class="fa-solid fa-triangle-exclamation text-red-500"></i>';
+            } else {
+                iconEl.innerHTML = '<i class="fa-solid fa-circle-info text-sky-500"></i>';
+            }
+
+            toast.classList.remove('translate-y-20', 'opacity-0');
+            toast.classList.add('translate-y-0', 'opacity-100');
+
+            setTimeout(() => {
+                toast.classList.remove('translate-y-0', 'opacity-100');
+                toast.classList.add('translate-y-20', 'opacity-0');
+            }, 3000);
+        }
+
+        // Run Onload
+        window.onload = function() {
+            initApp();
+        }
+    </script>
+</body>
+</html>
